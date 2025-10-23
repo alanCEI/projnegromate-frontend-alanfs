@@ -55,5 +55,5 @@
 }
 /* Hover */
 .MuralsGalleryItem:hover .MuralsGalleryItem-title {
-    opacity: 1; /* Completamente visible */
+    opacity: 1;
 }

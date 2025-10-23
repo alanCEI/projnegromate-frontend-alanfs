@@ -31,15 +31,6 @@
   flex-direction: column;
   gap: 1.5rem;
 }
-/*
-.LoginForm .Form-group label {
-  display: block;
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--dark-bg);
-  margin-bottom: 0.25rem;
-}
-*/
 /* ===================================================================== */
 /* === INPUTS DEL FORMULARIO === */
 /* ===================================================================== */

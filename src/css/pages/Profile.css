@@ -42,10 +42,10 @@
 }
 /* Hover */
 .ToggleButton:hover {
-  background-color: var(--dark-bg); /* Fondo alternativo al pasar el mouse */
+  background-color: var(--dark-bg); 
 }
 /* Estado activo del botón */
 .ToggleButton--active {
-  background-color: var(--contrast-color); /* Fondo con color de acento */
-  color: var(--main-color); /* Color de texto invertido para contraste */
+  background-color: var(--contrast-color); 
+  color: var(--main-color); 
 }
